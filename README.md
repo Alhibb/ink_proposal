@@ -2,220 +2,322 @@
 
 # ink! v6 Developer Curriculum & Roadmap
 
-<div align="center">
-
-**A complete technical education pathway from Beginner to Production-Ready Smart Contract Engineer.**
-
 **Proposed by:** Ibrahim Rabiu  
-<a href="https://t.me/Alhibb"><img src="https://img.shields.io/badge/Telegram-%40Alhibb-2CA5E0?style=flat&logo=telegram" alt="Telegram"></a>
-<a href="https://x.com/I_BakonDare"><img src="https://img.shields.io/badge/X-%40I__BakonDare-000000?style=flat&logo=x" alt="X"></a>
-
-</div>
+**Telegram:** @Alhibb  
+**X (Twitter):** I_BakonDare
 
 ---
 
 ## <i class="fa-solid fa-map"></i> Overview
 
-This curriculum is designed to guide developers through a structured journey, mastering Rust fundamentals, blockchain architecture, and the specifics of the **ink! v6** smart contract ecosystem.
+This curriculum represents a complete technical education pathway designed to guide developers from absolute zero to professional competency. The roadmap transitions learners through **Beginner** → **Intermediate** → **Advanced** → **Production-Ready Smart Contract Engineer**.
 
-It covers the full stack of decentralized application development:
-*   **Core:** Rust fundamentals & Blockchain basics.
-*   **Development:** ink! v6 syntax, storage patterns, and tooling.
-*   **Architecture:** PSP standards, cross-contract logic, and XCM.
-*   **Production:** Security audits, gas optimization, and mainnet deployment.
-*   **Integration:** Frontend connections, SDK creation, and DX improvements.
+**Key focus areas include:**
+*   Rust fundamentals for blockchain
+*   Polkadot & Substrate architecture basics
+*   ink! v6 smart contract development
+*   Storage patterns and PSP standards
+*   Cross-contract architecture and XCM design
+*   Security, auditing, and production deployment
 
-### <i class="fa-solid fa-bullseye"></i> Target Audience
-*   **Individual Developers** transitioning to Polkadot.
-*   **DevRel Teams** building educational content.
-*   **Bootcamps & Universities** adopting Web3 tracks.
-*   **Web3 Organizations** training internal engineering teams.
+**Optimized for:**
+*   <i class="fa-solid fa-user"></i> Independent Developers
+*   <i class="fa-solid fa-users"></i> DevRel Teams
+*   <i class="fa-solid fa-laptop-code"></i> Bootcamps, Workshops & Hackathons
+*   <i class="fa-solid fa-building"></i> Web3 Organizations (Internal Training)
+*   <i class="fa-solid fa-university"></i> Universities (Polkadot Tracks)
 
 ---
 
 ## <i class="fa-solid fa-layer-group"></i> Curriculum Structure
 
-The curriculum is divided into **5 Strategic Layers**, designed to be taken sequentially.
+The curriculum is divided into **5 major layers**, systematically building complexity.
 
-### 1. Foundations Layer
-**Goal:** Enable absolute beginners to gain the Rust and blockchain mental models required to understand ink!.
+1.  **Foundations Layer** (Rust & Blockchain Theory)
+2.  **Beginner ink! Layer** (Syntax, Tooling, First Deployment)
+3.  **Intermediate ink! Layer** (Standards, Upgrades, Optimization)
+4.  **Advanced ink! Layer** (Architecture, Security, XCM)
+5.  **Production Layer** (Release Engineering)
 
-#### <i class="fa-solid fa-code"></i> Module 1: Rust Primer for ink! Developers
+---
+
+## 1. Foundations Layer
+**Goal:** Enable absolute beginners to gain the Rust and blockchain fundamentals required to understand ink!.
+
+### Module 1 — Rust Primer for ink! Developers
 *   **Difficulty:** Absolute Beginner
-*   **Focus:** A minimal, practical Rust crash course tailored specifically to smart contract constraints.
+*   **Goal:** A minimal, practical Rust crash course tailored specifically to smart contract constraints.
 *   **Topics:**
-    *   Ownership, borrowing, and references.
-    *   Structs, traits, and enums.
-    *   Pattern matching and Error handling (`Result`, `Option`).
-    *   Macros and Modules.
-    *   **Crucial:** `no_std` mode and Wasm constraints.
-*   **Hands-On:** Build a mini Rust calculator; Implement a state machine with enums.
+    *   Ownership, borrowing, and references
+    *   Structs, traits, and enums
+    *   Implementations and generics
+    *   Pattern matching and Error handling (Result, Option)
+    *   Macros and Modules
+    *   `no_std` mode and Wasm constraints
+*   **Hands-On Exercise:** Build a mini Rust calculator and a state machine using enums.
+*   **Outcome:** Developer can read and write Rust confidently enough to work in the ink! environment.
 
-#### <i class="fa-solid fa-cube"></i> Module 2: Blockchain & Smart Contract Fundamentals
+### Module 2 — Blockchain & Smart Contract Fundamentals
 *   **Difficulty:** Absolute Beginner
-*   **Focus:** Conceptual foundation before writing code.
+*   **Goal:** Build the conceptual foundation before writing code.
 *   **Topics:**
-    *   Polkadot architecture: Relay chain, Parachains, and Nodes.
-    *   Smart contract determinism.
-    *   Wasm vs EVM comparison.
-    *   Gas metering, execution refunds, and the Account model.
-*   **Hands-On:** Diagram a full smart contract lifecycle.
+    *   What is a blockchain?
+    *   Polkadot architecture: Parachains vs. System Chains
+    *   Nodes, extrinsics, and transactions
+    *   Smart contract determinism (Wasm vs EVM)
+    *   Gas, metering, and execution refunds
+    *   The Polkadot Account Model
+*   **Hands-On Exercise:** Diagram a smart contract lifecycle.
+*   **Outcome:** Developer understands blockchain execution and Polkadot’s specific architecture.
 
 ---
 
-### 2. Beginner ink! v6 Layer
-**Goal:** Master the syntax, tooling, and workflow for building and deploying basic contracts.
+## 2. Beginner ink! v6 Layer
+**Goal:** Learn ink! v6 basics, tooling, and how to build and deploy the first contracts.
 
-#### <i class="fa-solid fa-circle-info"></i> Module 3: Introduction to Polkadot Smart Contracts
-*   **Topics:** Why Wasm? Parachains vs System chains; `substrate-contracts-node` utility.
-
-#### <i class="fa-solid fa-laptop-code"></i> Module 4: ink! v6 Core Concepts
-*   **Focus:** The anatomy of a contract.
+### Module 3 — Introduction to Polkadot Smart Contracts
+*   **Difficulty:** Beginner
+*   **Goal:** Understand the "Why" and "Where" of ink!.
 *   **Topics:**
-    *   The v6 macro system.
-    *   Storage layout `#[ink(storage)]`.
-    *   Constructors, Messages, Events, and Errors.
-    *   Selectors and Metadata generation.
+    *   Why Wasm-based smart contracts?
+    *   ink! vs. Solidity
+    *   Role of `substrate-contracts-node`
+    *   Contract storage and execution environments
+    *   Metadata generation
+*   **Outcome:** Developer understands the role of ink! on Polkadot.
 
-#### <i class="fa-solid fa-screwdriver-wrench"></i> Module 5: The Development Toolchain
-*   **Topics:** Rust stable/nightly setup; `cargo-contract` v4+; Polkadot.js UI; VSCode + Rust Analyzer configuration.
+### Module 4 — ink! v6 Core Concepts
+*   **Difficulty:** Beginner
+*   **Goal:** Master the building blocks of an ink! contract.
+*   **Topics:**
+    *   Structure of an ink! v6 contract
+    *   The new v6 macro system
+    *   Storage (`#[ink(storage)]`)
+    *   Constructors (`#[ink(constructor)]`)
+    *   Messages (`#[ink(message)]`)
+    *   Events (`#[ink(event)]`) and Errors (`#[ink(error)]`)
+*   **Hands-On Exercise:** Create a simple contract with a constructor, getter, and setter.
+*   **Outcome:** Developer can understand and write simple ink! contract logic.
 
-#### <i class="fa-solid fa-rocket"></i> Module 6: Your First ink! v6 Contract
-*   **Focus:** End-to-end workflow.
-*   **Project:** Build a "Counter" and "Hello Contract".
-*   **Outcome:** Compile, test locally, and deploy via Polkadot.js.
+### Module 5 — Setting Up the Toolchain
+*   **Difficulty:** Beginner
+*   **Goal:** Configure a robust development environment.
+*   **Topics:**
+    *   Rust stable + nightly toolchains
+    *   `cargo-contract` v4+ installation
+    *   Running `substrate-contracts-node`
+    *   VSCode + Rust Analyzer + Clippy setup
+    *   Understanding `.contract` bundles
+*   **Outcome:** Developer can build and deploy ink! contracts locally.
 
-#### <i class="fa-solid fa-folder-open"></i> Module 7: Beginner Projects
-*   **Projects:** To-do list; Guess the Number game; Basic Voting system; Key-value database.
+### Module 6 — Your First ink! v6 Contract
+*   **Difficulty:** Beginner
+*   **Goal:** Full walkthrough: Code → Compile → Deploy → Interact.
+*   **Topics:**
+    *   Project structure
+    *   Implementing a counter
+    *   Understanding build artifacts
+    *   Deploying via Polkadot.js
+*   **Project:** "Hello Contract" / Counter.
+*   **Outcome:** Developer has manually deployed their first code.
 
-#### <i class="fa-solid fa-terminal"></i> Module 8: Interaction & Polkadot.js
-*   **Focus:** Manual contract interaction.
-*   **Topics:** Instantiation, reading storage, handling gas limits, and decoding events.
+### Module 7 — Beginner ink! Projects
+*   **Difficulty:** Beginner
+*   **Goal:** Repetition and application of basics.
+*   **Projects:**
+    *   To-do List Contract
+    *   Notes Contract with Events
+    *   Game: "Guess the Number"
+    *   Basic Voting Contract
+    *   Key-Value Database
+*   **Outcome:** Developer becomes comfortable writing basic smart contracts independently.
 
-#### <i class="fa-solid fa-window-maximize"></i> Module 9: Frontend Integration
-*   **Focus:** Connecting ink! to React/Vue/Next.js.
-*   **Topics:** `@polkadot/api`, extension connection, signing extrinsics, and query handling.
+### Module 8 — Interaction Using Polkadot.js Apps
+*   **Difficulty:** Beginner
+*   **Goal:** Master manual contract interaction.
+*   **Topics:**
+    *   Instantiating contracts
+    *   Calling messages and viewing storage
+    *   Verifying types and reading events
+    *   Managing gas limits
+*   **Outcome:** Developer can interact confidently with live contracts.
+
+### Module 9 — Frontend Integration Basics
+*   **Difficulty:** Beginner
+*   **Goal:** Connect ink! logic to a web interface.
+*   **Topics:**
+    *   Using `@polkadot/api`
+    *   Connecting accounts and sending extrinsics
+    *   Reading storage and handling multi-value results
+*   **Project:** UI for the Counter and To-Do List contracts.
+*   **Outcome:** Developer understands full-stack dApp integration.
 
 ---
 
-### 3. Intermediate ink! v6 Layer
-**Goal:** Build real-world, maintainable, multi-contract systems using industry standards.
+## 3. Intermediate ink! v6 Layer
+**Goal:** Build real-world, maintainable, multi-contract systems using established standards.
 
-#### <i class="fa-solid fa-network-wired"></i> Module 10: Cross-Contract Calls
-*   **Focus:** Inter-contract communication.
-*   **Topics:** Selector hashing, `call::build`, reentrancy protection, and handling return values.
+### Module 10 — Cross-Contract Calls
+*   **Difficulty:** Intermediate
+*   **Goal:** Understand inter-contract communication.
+*   **Topics:**
+    *   Caller vs. Callee architecture
+    *   Selector hashing
+    *   `call::build` methodology
+    *   Gas forwarding, limits, and reentrancy
+*   **Project:** Multi-contract wallet system.
+*   **Outcome:** Developer is able to compose multi-contract systems.
 
-#### <i class="fa-solid fa-certificate"></i> Module 11: Token Standards (PSP)
-*   **Focus:** Fungible and Non-Fungible Tokens.
-*   **Topics:** PSP22 (ERC20-like), PSP34 (NFTs), PSP37 (Multi-token), Access Control, and Royalties.
+### Module 11 — Token Standards: PSP22, PSP34, PSP37
+*   **Difficulty:** Intermediate
+*   **Goal:** Implement standard assets (Fungible, NFT, Multi-token).
+*   **Topics:**
+    *   PSP22 (Fungible Tokens)
+    *   PSP34 (NFTs)
+    *   PSP37 (Multi-Tokens)
+    *   Access control, approvals, and royalties
+*   **Projects:** Custom Token and NFT Collection.
+*   **Outcome:** Developer can create production-ready token systems.
 
-#### <i class="fa-solid fa-sitemap"></i> Module 12: Modular Architecture
-*   **Topics:** Traits, internal modules, cross-crate interfaces, and file structure for large projects.
+### Module 12 — Modular & Multi-File Architecture
+*   **Difficulty:** Intermediate
+*   **Goal:** Structure scalable projects.
+*   **Topics:**
+    *   Internal modules and reusable traits
+    *   Splitting logic into separate files
+    *   Shared crates for types
+*   **Project:** Modular Marketplace.
+*   **Outcome:** Developer writes clean, scalable architectures.
 
-#### <i class="fa-solid fa-rotate"></i> Module 13: Upgradeable Contracts
-*   **Focus:** Long-term maintenance.
-*   **Topics:** Proxy patterns, Set Code Hash, storage layout stability, and data migration.
+### Module 13 — Upgradeable Smart Contracts
+*   **Difficulty:** Intermediate
+*   **Goal:** Manage contract lifecycles.
+*   **Topics:**
+    *   Proxy-based upgrades
+    *   Storage layout stability
+    *   State migration techniques
+*   **Project:** Upgradeable Staking Contract.
+*   **Outcome:** Developer understands how to maintain evolving contracts.
 
-#### <i class="fa-solid fa-vial"></i> Module 14: Testing & QA
-*   **Topics:** Unit tests `#[ink::test]`, mocking cross-contract calls, fuzzing, and property-based testing.
+### Module 14 — Testing ink! Smart Contracts
+*   **Difficulty:** Intermediate
+*   **Goal:** Ensure reliability and safety.
+*   **Topics:**
+    *   Unit tests with `#[ink::test]`
+    *   Off-chain environment mocking
+    *   Testing errors, events, and cross-contract calls
+    *   Fuzzing strategies
+*   **Outcome:** Developer can test contracts thoroughly.
 
-#### <i class="fa-solid fa-bug"></i> Module 15: Debugging
-*   **Topics:** `env::debug_println`, tracing storage, and interpreting Wasm traps.
+### Module 15 — Debugging & Diagnostics
+*   **Difficulty:** Intermediate
+*   **Topics:** `env::debug_println`, interpreting panics, tracing storage, diagnosing Wasm traps.
 
-#### <i class="fa-solid fa-gauge-high"></i> Module 16: Storage & Gas Optimization
-*   **Focus:** Efficiency and cost reduction.
-*   **Topics:** Mapping vs Lazy, packing data, efficient hashing, and read/write minimization.
+### Module 16 — Storage & Gas Optimization
+*   **Difficulty:** Intermediate
+*   **Topics:** Mapping vs Lazy, packed data structures, minimizing R/W operations, hashing strategies.
 
-#### <i class="fa-solid fa-cloud-arrow-up"></i> Module 17: Live Network Deployment
-*   **Targets:** Astar, Aleph Zero, Phala, Contracts-Parachain.
-*   **Topics:** Mainnet gas estimation, verification, and cost analysis.
+### Module 17 — Deploying to Live Networks
+*   **Difficulty:** Intermediate
+*   **Networks:** Astar, Aleph Zero, Phala, Contracts-Parachain.
+*   **Topics:** Real gas costs, metadata verification, and safe deployment strategies.
 
 ---
 
-### 4. Advanced ink! v6 Layer
-**Goal:** Architect complex ecosystems, SDKs, and cross-chain solutions.
+## 4. Advanced ink! v6 Layer
+**Goal:** Build complex systems, SDKs, cross-chain solutions, and secure apps.
 
-#### <i class="fa-solid fa-city"></i> Module 18: Advanced Architecture
-*   **Topics:** Registries, Factories, DAO Governance systems, and Service Orchestration.
+### Module 18 — Advanced Multi-Contract Architecture
+*   **Topics:** Orchestrating registries, factories, upgradable services, and DAO governance.
 
-#### <i class="fa-solid fa-microchip"></i> Module 19: Gas Engineering
-*   **Topics:** Micro-optimizations, binary size reduction, and memory management.
+### Module 19 — Gas Engineering & Benchmarking
+*   **Topics:** Micro-optimizations, code size reduction, and memory management.
 
-#### <i class="fa-solid fa-sliders"></i> Module 20: Custom Environments
-*   **Topics:** Custom chain extensions, randomness, and oracle simulations.
+### Module 20 — Custom Environment Implementations
+*   **Topics:** Custom randomness, Chain Extensions, and contract-wide config traits.
 
-#### <i class="fa-solid fa-triangle-exclamation"></i> Module 21: Unsafe Rust
-*   **Topics:** Wasm memory models, FFI, and safe abstractions over `unsafe` code.
+### Module 21 — Unsafe Rust in ink!
+*   **Topics:** Memory models in Wasm, FFI considerations, and when to avoid `unsafe`.
 
-#### <i class="fa-solid fa-shield-halved"></i> Module 22: Security Engineering
-*   **Topics:** Audit methodologies, reentrancy checks, storage collisions, and DOS prevention.
+### Module 22 — Security Engineering & Auditing
+*   **Topics:** Reentrancy, DoS patterns, storage collisions, access control flaws, and auditing methodologies.
+*   **Project:** Perform a security audit on a previous project.
 
-#### <i class="fa-solid fa-box-open"></i> Module 23: SDK Development
-*   **Topics:** creating developer-friendly libraries and abstraction layers.
+### Module 23 — SDK & Library Development
+*   **Topics:** Designing reusable modules, domain-driven libraries, and improving DX.
 
-#### <i class="fa-solid fa-bridge"></i> Module 24: XCM & Cross-Chain
-*   **Topics:** XCM messaging, contract-to-pallet interactions, and multi-chain orchestration.
+### Module 24 — Cross-Chain ink! Contracts with XCM
+*   **Topics:** XCM messaging basics, contract-to-pallet messaging, and multi-chain orchestration.
+*   **Project:** Cross-chain payment router.
 
-#### <i class="fa-solid fa-wallet"></i> Module 25: Full dApp Architecture
-*   **Topics:** Wallet integration (Talisman/Subwallet), indexing, caching, and UI/UX best practices.
+### Module 25 — Wallet Integration & Full dApp Architecture
+*   **Topics:** Integrating Talisman/Subwallet, frontend caching, and UI/UX best practices.
 
-#### <i class="fa-solid fa-server"></i> Module 26: Production Standards
-*   **Topics:** CI/CD, artifact management, versioning, and release checklists.
+---
+
+## 5. Production Layer
+**Goal:** Prepare for enterprise-grade releases.
+
+### Module 26 — Production Deployment Standards
+*   **Difficulty:** Advanced/Production
+*   **Topics:**
+    *   Documentation generation
+    *   Linting and formatting requirements
+    *   Versioning strategy and artifact management
+    *   Mainnet release checklists
+*   **Outcome:** Developer is ready for real enterprise deployments.
 
 ---
 
 ## <i class="fa-solid fa-list-ul"></i> Tutorials Summary
 
-| Level | Tutorial | Est. Time |
+| Level | Tutorial | Duration (Approx) |
 | :--- | :--- | :--- |
 | **Beginner** | Rust Primer | 45 min |
-| | Smart Contract Fundamentals | 30 min |
-| | First Contract & Tooling | 60 min |
-| | Events, Errors & Storage | 110 min |
-| | Frontend Integration | 80 min |
-| **Intermediate** | Cross-Contract Calls | 60 min |
-| | PSP22 & PSP34 Implementation | 4 hours |
-| | Upgradeable Contracts | 2 hours |
-| | Testing Suites | 2 hours |
-| **Advanced** | Multi-contract DAO | 3 hours |
-| | Custom Environments | 2 hours |
-| | Security Audit Masterclass | 3 hours |
-| | XCM Cross-Chain Contracts | 3 hours |
+| | First Contract & Tooling | 1 hr |
+| | Events, Errors & Storage | 2 hrs |
+| | Simple Frontend Integration | 1.5 hrs |
+| **Intermediate** | Cross-Contract Calls | 1 hr |
+| | PSP22 & PSP34 Implementation | 4 hrs |
+| | Upgradeable Contracts | 2 hrs |
+| | Testing & Optimization | 3.5 hrs |
+| **Advanced** | Multi-Contract DAO | 3 hrs |
+| | Security Audit Masterclass | 3 hrs |
+| | SDK Creation | 3 hrs |
+| | XCM Cross-Chain Contracts | 3 hrs |
 
 ---
 
 ## <i class="fa-solid fa-route"></i> Developer Journey
 
-1.  **<i class="fa-solid fa-seedling"></i> Phase 1: Foundations**
-    *   Rust syntax → Blockchain theory → ink! mental model.
-2.  **<i class="fa-solid fa-hammer"></i> Phase 2: Beginner**
-    *   "Hello World" → Deployment → Frontend connection → Simple logic.
-3.  **<i class="fa-solid fa-gears"></i> Phase 3: Intermediate**
-    *   Composability → Standards (PSP) → Testing → Optimization.
-4.  **<i class="fa-solid fa-crown"></i> Phase 4: Advanced**
-    *   Ecosystem architecture → Security auditing → XCM → SDKs.
-5.  **<i class="fa-solid fa-check-double"></i> Phase 5: Production**
-    *   Documentation → CI/CD → Mainnet Launch.
+1.  **Phase 1: Foundations** — Rust proficiency and Blockchain theory.
+2.  **Phase 2: Beginner** — "Hello World", local deployment, and simple dApps.
+3.  **Phase 3: Intermediate** — Standards (PSP), testing, and gas optimization.
+4.  **Phase 4: Advanced** — Ecosystem architecture, security, and XCM.
+5.  **Phase 5: Production** — Documentation, auditing, and mainnet launch.
 
 ---
 
-## <i class="fa-solid fa-gift"></i> Community & Certification
+## <i class="fa-solid fa-gift"></i> Bonus & Community
 
 ### Engagement
-*   **Weekly Code-Alongs:** Live coding sessions.
-*   **GitHub Templates:** Ready-to-use repositories.
-*   **Mentorship:** Office hours with senior developers.
+*   <i class="fa-solid fa-video"></i> Weekly code-along sessions
+*   <i class="fa-solid fa-code-branch"></i> Public GitHub template repos
+*   <i class="fa-solid fa-phone"></i> Monthly ink! builders call
+*   <i class="fa-solid fa-chalkboard-user"></i> Office hours and mentorship
+
+### Workshop & Hackathon Ideas
+*   **NFT Marketplace Bootcamp**
+*   **Build a Multi-Contract DAO**
+*   **On-chain Payment Streaming**
+*   **Cross-chain Subscription Protocol**
 
 ### Certifications
 *   <i class="fa-solid fa-certificate"></i> **ink! Foundations Certificate**
 *   <i class="fa-solid fa-certificate"></i> **ink! Builder Certificate**
 *   <i class="fa-solid fa-certificate"></i> **ink! Smart Contract Engineer**
-*   <i class="fa-solid fa-certificate"></i> **ink! Security Specialist**
+*   <i class="fa-solid fa-shield-halved"></i> **ink! Security Specialist**
 
-### Hackathon Ideas
-*   <i class="fa-solid fa-lightbulb"></i> Cross-chain subscription protocols.
-*   <i class="fa-solid fa-lightbulb"></i> Decentralized credential registries.
-*   <i class="fa-solid fa-lightbulb"></i> On-chain payroll management systems.
 
 ---
 
